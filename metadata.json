@@ -1,0 +1,6 @@
+{
+  "name": "Anything but the Metric System",
+  "description": "Convert everyday objects, produce, and animals to inches and centimeters based on average weights and lengths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
